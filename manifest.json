@@ -1,0 +1,9 @@
+{
+  "name": "Nepali Calculator",
+  "short_name": "Calculator",
+  "start_url": "/Nepali-calculator/",
+  "scope": "/Nepali-calculator/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000"
+}
